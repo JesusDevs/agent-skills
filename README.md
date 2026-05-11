@@ -5,7 +5,7 @@
 Auto-detects and installs curated skills to **all** your AI coding agents simultaneously.
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/agent-skills.git
+git clone https://github.com/JesusDevs/agent-skills.git
 cd agent-skills
 ./install.sh
 ```

@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "repository": "https://github.com/YOUR_USERNAME/agent-skills",
+  "repository": "https://github.com/JesusDevs/agent-skills",
   "description": "Universal AI Agent Skills — auto-installs to Claude Code, Cursor, Kiro, Antigravity, Gemini CLI, GitHub Copilot",
   "skills": [
     {
