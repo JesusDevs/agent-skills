@@ -1,0 +1,72 @@
+{
+  "version": "1.0.0",
+  "repository": "https://github.com/YOUR_USERNAME/agent-skills",
+  "description": "Universal AI Agent Skills — auto-installs to Claude Code, Cursor, Kiro, Antigravity, Gemini CLI, GitHub Copilot",
+  "skills": [
+    {
+      "name": "langgraph-python",
+      "description": "Comprehensive LangGraph Python skill for building stateful, multi-agent applications with LLMs. Covers Graph API, Functional API, Supervisor pattern, workflows, persistence, streaming, interrupts, memory, subgraphs, and 7 production error-handling strategies.",
+      "version": "1.0.0",
+      "author": "jesus",
+      "tags": ["langgraph", "multi-agent", "python", "langchain", "supervisor"],
+      "source": "local",
+      "path": "skills/langgraph-python",
+      "has_scripts": true,
+      "has_examples": true
+    },
+    {
+      "name": "playwright-agent",
+      "description": "Playwright Agent CLI skill for browser automation, test generation, session management, network mocking, and tracing in coding agents.",
+      "version": "1.0.0",
+      "author": "microsoft",
+      "tags": ["playwright", "browser", "testing", "automation", "e2e"],
+      "source": "local",
+      "path": "skills/playwright-agent",
+      "has_scripts": false,
+      "has_examples": false,
+      "external_install": "npx -y playwright-cli install --skills"
+    }
+  ],
+  "agents": {
+    "claude-code": {
+      "detect": "~/.claude",
+      "global_path": "~/.claude/skills",
+      "project_path": ".claude/skills",
+      "format": "skill.md",
+      "notes": "SKILL.md with YAML frontmatter"
+    },
+    "kiro": {
+      "detect": "~/.kiro",
+      "global_path": "~/.kiro/skills",
+      "project_path": ".kiro/skills",
+      "format": "skill.md",
+      "notes": "Same format as Claude Code"
+    },
+    "antigravity": {
+      "detect": "~/.gemini/antigravity",
+      "global_path": "~/.gemini/antigravity/skills",
+      "project_path": ".agents/skills",
+      "format": "skill.md",
+      "notes": "Google Antigravity agent"
+    },
+    "gemini-cli": {
+      "detect": "~/.gemini",
+      "global_path": "~/.gemini/skills",
+      "project_path": ".gemini/skills",
+      "format": "skill.md",
+      "notes": "Gemini CLI agent"
+    },
+    "cursor": {
+      "detect_project": ".cursor",
+      "project_path": ".cursor/rules",
+      "format": "mdc",
+      "notes": "Requires .mdc format with frontmatter"
+    },
+    "github-copilot": {
+      "detect_project": ".github",
+      "project_path": ".github/instructions",
+      "format": "instructions.md",
+      "notes": "Requires .instructions.md with applyTo frontmatter"
+    }
+  }
+}

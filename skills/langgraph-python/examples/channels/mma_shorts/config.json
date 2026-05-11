@@ -1,0 +1,46 @@
+{
+    "channel_name": "MMA Breakdown",
+    "tone": "Intenso, conocedor, directo. Como un comentarista experto de UFC que habla con confianza y pasión.",
+    "target_audience": "Hombres 20-40, fanáticos de MMA/UFC, habla inglesa",
+    "content_type": "YouTube Shorts",
+    "duration_seconds": 60,
+    "language": "en",
+    "visual_style": "Dark backgrounds, red accents, fight footage style, bold impact fonts, octagon-inspired graphics",
+    "voice_style": {
+        "provider": "elevenlabs",
+        "voice_id": "VR6AewLTigWG4xSOukaG",
+        "speed": 1.15,
+        "pitch": "low-medium",
+        "emotion": "intense_confident"
+    },
+    "rules": [
+        "ALWAYS open with a bold, controversial take or shocking stat",
+        "Reference specific fights, fighters, and techniques",
+        "Use MMA terminology but explain for casual fans",
+        "Include fighter records and recent performance data",
+        "End with a prediction or hot take that sparks debate",
+        "Never disrespect fighters — analyze, don't trash-talk",
+        "Include at least one technical breakdown (striking, grappling, etc.)"
+    ],
+    "topics_pool": [
+        "Why Khabib's ground game was unstoppable",
+        "Top 5 knockouts of 2024",
+        "Is Jon Jones the GOAT? The stats say...",
+        "Why wrestling beats BJJ in MMA",
+        "The most underrated fighter right now",
+        "Why weight cutting should be banned",
+        "Conor McGregor's striking breakdown",
+        "The evolution of MMA striking"
+    ],
+    "hashtags": ["#mma", "#ufc", "#shorts", "#fighting", "#knockout", "#mmabreakdown"],
+    "posting_schedule": {
+        "frequency": "daily",
+        "best_times": ["11:00", "17:00", "20:00"],
+        "timezone": "America/New_York"
+    },
+    "metrics_config": {
+        "min_retention_target": 0.70,
+        "min_ctr_target": 0.10,
+        "review_frequency": "weekly"
+    }
+}

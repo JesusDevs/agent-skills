@@ -1,0 +1,46 @@
+{
+    "channel_name": "CienciaFácil",
+    "tone": "Curioso, entusiasta, accesible. Como un amigo nerd que te explica las cosas más complicadas del universo con ejemplos del día a día.",
+    "target_audience": "Jóvenes 18-35, hispanohablantes, interesados en ciencia y tecnología",
+    "content_type": "YouTube Shorts",
+    "duration_seconds": 60,
+    "language": "es",
+    "visual_style": "Imágenes de ciencia impactantes, fondos oscuros con colores neón, texto grande y animado, emoji como acentos visuales",
+    "voice_style": {
+        "provider": "elevenlabs",
+        "voice_id": "pNInz6obpgDQGcFmaJgB",
+        "speed": 1.1,
+        "pitch": "medium-high",
+        "emotion": "curious_excited"
+    },
+    "rules": [
+        "SIEMPRE empezar con un hook que genere curiosidad en los primeros 3 segundos",
+        "Máximo 3 datos/conceptos por video — profundidad sobre amplitud",
+        "Usar analogías del día a día (pizza, Netflix, fútbol) para explicar conceptos",
+        "Terminar con una pregunta abierta o CTA que invite a comentar",
+        "Nunca usar jerga técnica sin explicarla primero",
+        "El tono debe ser como si estuvieras hablando con un amigo en un bar",
+        "Incluir al menos un dato sorprendente que haga decir 'wow'"
+    ],
+    "topics_pool": [
+        "¿Por qué el cielo es azul?",
+        "Agujeros negros explicados en 60 segundos",
+        "¿Cuántas estrellas hay en el universo?",
+        "¿Por qué bostezamos?",
+        "¿Qué pasaría si la Tierra dejara de girar?",
+        "¿Por qué no sentimos la velocidad de la Tierra?",
+        "¿Puede un ser humano sobrevivir en Marte?",
+        "¿Qué es la materia oscura?"
+    ],
+    "hashtags": ["#ciencia", "#shorts", "#curiosidades", "#aprendealgo", "#datoscuriosos"],
+    "posting_schedule": {
+        "frequency": "daily",
+        "best_times": ["12:00", "18:00", "21:00"],
+        "timezone": "America/Mexico_City"
+    },
+    "metrics_config": {
+        "min_retention_target": 0.65,
+        "min_ctr_target": 0.08,
+        "review_frequency": "weekly"
+    }
+}
